@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simulado Interativo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Background Animated -->
+  <div class="bg-shape shape-1"></div>
+  <div class="bg-shape shape-2"></div>
+  <div class="bg-shape shape-3"></div>
+
+  <div class="container glass-panel">
+
+    <!-- TELA INICIAL -->
+    <div id="start-screen" class="screen active">
+      <h1 class="title">Simulado Interativo</h1>
+      <p class="subtitle">Teste seus conhecimentos em diversas áreas!</p>
+      
+      <!-- Seção de Conexão de Arquivo Local -->
+      <div class="database-section">
+        <div class="db-header" style="justify-content: center; flex-direction: column; text-align: center; gap: 15px;">
+          <h3 id="current-db-name-label" style="color: var(--primary-color);">Nenhum arquivo conectado</h3>
+          <p style="font-size: 0.9rem; color: var(--text-muted);">Para iniciar, conecte o arquivo .json da pasta do seu projeto ou carregue o banco padrão.</p>
+          <div class="db-actions" style="justify-content: center; display: flex; gap: 10px; flex-wrap: wrap;">
+            <button id="btn-connect-file" class="btn btn-outline">Conectar Arquivo Local (.json)</button>
+            <button id="btn-load-default" class="btn btn-outline">Carregar Banco Padrão</button>
+          </div>
+          <input type="file" id="file-input-fallback" accept=".json,application/json" style="display: none;">
+        </div>
+      </div>
+
+      <div class="status-board">
+        <h3>Status das Questões</h3>
+        <p>Você tem <span id="available-count" class="highlight">0</span> questões disponíveis.</p>
+      </div>
+
+      <div class="action-buttons">
+        <button id="btn-start" class="btn btn-primary btn-large" disabled>Iniciar Simulado</button>
+        <button id="btn-go-register" class="btn btn-outline btn-large" disabled>+ Cadastrar Questão</button>
+      </div>
+      <div class="action-buttons" style="margin-top: 15px;">
+        <button id="btn-reset-general" class="btn btn-danger btn-block" disabled>Reset Geral do Arquivo Atual</button>
+      </div>
+    </div>
+
+    <!-- TELA DE CADASTRO -->
+    <div id="register-screen" class="screen hidden">
+      <h2 class="title" style="font-size: 2rem;">Cadastrar Questão</h2>
+      <p class="subtitle">Salvando direto no arquivo local: <strong id="register-db-label"></strong></p>
+
+      <div class="tabs">
+        <button class="tab-btn active" data-target="tab-form">Via Formulário</button>
+        <button class="tab-btn" data-target="tab-json">Colar JSON</button>
+      </div>
+
+      <div class="tab-content active" id="tab-form">
+        <form id="question-form" class="register-form">
+          <div class="form-group">
+            <label>Enunciado da Questão</label>
+            <textarea id="reg-statement" class="form-control" required rows="3" placeholder="Digite a pergunta..."></textarea>
+          </div>
+          
+          <div class="alternatives-grid">
+            <div class="form-group">
+              <label>Alternativa 1 (Índice 0)</label>
+              <input type="text" id="reg-alt-0" class="form-control" required>
+            </div>
+            <div class="form-group">
+              <label>Alternativa 2 (Índice 1)</label>
+              <input type="text" id="reg-alt-1" class="form-control" required>
+            </div>
+            <div class="form-group">
+              <label>Alternativa 3 (Índice 2)</label>
+              <input type="text" id="reg-alt-2" class="form-control" required>
+            </div>
+            <div class="form-group">
+              <label>Alternativa 4 (Índice 3)</label>
+              <input type="text" id="reg-alt-3" class="form-control" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Qual é a alternativa correta?</label>
+            <select id="reg-correct" class="form-control" required>
+              <option value="0">Alternativa 1</option>
+              <option value="1">Alternativa 2</option>
+              <option value="2">Alternativa 3</option>
+              <option value="3">Alternativa 4</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Explicação (Mostrada no Gabarito)</label>
+            <textarea id="reg-explanation" class="form-control" required rows="2" placeholder="Por que essa é a resposta certa?"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block">Salvar no Arquivo Local</button>
+        </form>
+      </div>
+
+      <div class="tab-content hidden" id="tab-json">
+        <p style="font-size: 0.9rem; margin-bottom: 10px; color: var(--text-muted);">
+          Cole um objeto JSON ou um <b>Array (lista) de objetos JSON</b> para cadastrar várias questões de uma vez. O campo <code>id</code> será gerado automaticamente.
+        </p>
+
+        <details style="margin-bottom: 15px; background: rgba(255,255,255,0.05); padding: 10px; border-radius: 8px; font-size: 0.9rem; border: 1px solid rgba(255,255,255,0.1);">
+          <summary style="cursor: pointer; color: var(--primary-color); font-weight: bold;">💡 Dica: Prompt para IA (Gerar via Gemini/ChatGPT)</summary>
+          <p style="margin-top: 10px; color: var(--text-muted); font-size: 0.85rem;">
+            Copie o texto abaixo e cole na sua IA junto com a foto/print ou texto bruto da sua questão:
+          </p>
+          <pre style="background: #1a1a1a; padding: 10px; border-radius: 5px; color: #4ade80; white-space: pre-wrap; font-size: 0.8rem; margin-top: 5px; user-select: all;">eu vou te mandar questões e você vai formata-las como mostrada no modelo:
+
+[
+  {
+    "statement": "Enunciado da pergunta",
+    "alternatives": ["Alternativa 1", "Alternativa 2", "Alternativa 3", "Alternativa 4", "Alternativa 5"],
+    "correctAnswerIndex": 0,
+    "explanation": "Explicação detalhada da resposta."
+  }
+]</pre>
+        </details>
+
+        <textarea id="reg-json-input" class="form-control json-editor" rows="10" placeholder='{
+  "statement": "Qual é a unidade de força no SI?",
+  "alternatives": ["Joule", "Newton", "Watt", "Pascal"],
+  "correctAnswerIndex": 1,
+  "explanation": "No Sistema Internacional, a força é medida em Newtons (N)."
+}'></textarea>
+        <button id="btn-save-json" class="btn btn-primary btn-block" style="margin-top: 15px;">Salvar a partir do JSON</button>
+      </div>
+
+      <div class="action-buttons" style="margin-top: 20px;">
+        <button id="btn-back-home" class="btn btn-outline btn-block">Voltar ao Início</button>
+      </div>
+    </div>
+
+    <!-- TELA DE SIMULADO -->
+    <div id="quiz-screen" class="screen hidden">
+      <div class="quiz-header">
+        <div class="progress-info">
+          <span class="question-counter">Questão <span id="current-q-num">1</span>/10</span>
+        </div>
+        <div class="progress-bar-bg">
+          <div class="progress-bar-fill" id="progress-bar"></div>
+        </div>
+      </div>
+
+      <div class="question-area">
+        <h2 id="question-statement" class="statement">Aqui vai a pergunta?</h2>
+        <div id="alternatives-container" class="alternatives">
+          <!-- Alternativas geradas via JS -->
+        </div>
+      </div>
+
+      <div class="quiz-footer">
+        <button id="btn-next" class="btn btn-primary" disabled>Próxima</button>
+      </div>
+    </div>
+
+    <!-- TELA DE RESULTADOS -->
+    <div id="results-screen" class="screen hidden">
+      <h2 class="title">Resultados do Simulado</h2>
+      
+      <div class="score-board">
+        <div class="score-circle">
+          <span id="score-text">0/10</span>
+        </div>
+        <p id="score-message" class="score-message">Sua nota final</p>
+      </div>
+
+      <div class="correction-area">
+        <h3>Correção Detalhada</h3>
+        <div id="correction-list" class="correction-list">
+          <!-- Correção gerada via JS -->
+        </div>
+      </div>
+
+      <div class="action-buttons">
+        <button id="btn-new-sim" class="btn btn-primary">Novo Simulado</button>
+        <button id="btn-results-reset-general" class="btn btn-danger">Reset Geral do Arquivo</button>
+        <button id="btn-results-home" class="btn btn-outline">Voltar ao Início</button>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,470 @@
+[
+  {
+    "statement": "Você deseja criar um objeto complexo formado por diferentes partes. Para isso, você define uma interface abstrata responsável com operações representando a criação dessas partes, permitindo que as implementações concretas dessa interface criem diferentes representações dessas partes. Qual padrão de projeto você utilizaria nessa situação?",
+    "alternatives": [
+      "Abstract Factory",
+      "Factory Method",
+      "Singleton",
+      "Prototype",
+      "Builder"
+    ],
+    "correctAnswerIndex": 4,
+    "explanation": "O padrão de projeto Builder é utilizado para criar objetos complexos, passo a passo. O padrão Builder define uma interface para criar objetos complexos, mas permite que as classes concretas que implementam essa interface definam como os objetos são criados. Isso permite que os objetos complexos sejam criados de diferentes maneiras, dependendo das necessidades do aplicativo.",
+    "id": 1
+  },
+  {
+    "statement": "Reduzir a necessidade de criar hierarquias paralelas de classes ou de criar subclasses apenas para instanciar objetos específicos é um dos efeitos obtidos com a aplicação de qual padrão?",
+    "alternatives": [
+      "Abstract Factory",
+      "Factory Method",
+      "Singleton",
+      "Prototype",
+      "Builder"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "O padrão Prototype permite que objetos sejam clonados de forma eficiente, reduzindo a necessidade de criar hierarquias paralelas de classes ou de criar subclasses apenas para instanciar objetos específicos.",
+    "id": 2
+  },
+  {
+    "statement": "Analise a estratégia de solução a seguir:\n\"Definir uma hierarquia de classes responsáveis pela instanciação de uma hierarquia paralela de classes produtos, em que cada classe concreta é capaz de instanciar um produto específico de cada tipo definido em uma família de produtos\".\nAssinale a alternativa com o nome do padrão que define essa estratégia:",
+    "alternatives": [
+      "Abstract Factory",
+      "Factory Method",
+      "Singleton",
+      "Prototype",
+      "Builder"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "O padrão Abstract Factory fornece uma interface para criar famílias de objetos relacionados ou dependentes sem especificar suas classes concretas. Ele resolve exatamente o problema de instanciar produtos específicos que pertencem a uma mesma família de produtos através de uma hierarquia de fábricas.",
+    "id": 3
+  },
+  {
+    "statement": "Em um sistema de vendas online, o padrão Abstract Factory é utilizado para criar objetos relacionados a diferentes categorias de produtos sem especificar suas classes concretas. Isso permite flexibilidade na adição de novas categorias de produtos.\nQual é o propósito do padrão Abstract Factory neste contexto?",
+    "alternatives": [
+      "Garantir que apenas uma instância de uma classe seja criada.",
+      "Permitir a construção de um objeto em múltiplas etapas.",
+      "Criar uma família de objetos relacionados sem especificar suas classes concretas.",
+      "Clonar objetos mantendo seu estado original.",
+      "Gerenciar o ciclo de vida de objetos complexos."
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "O padrão Abstract Factory é amplamente utilizado em sistemas onde é necessário criar famílias de objetos relacionados sem acoplar o código às classes concretas. No caso de um sistema de vendas online, ele permite a adição e gerenciamento de diferentes categorias de produtos de forma flexível, facilitando a expansão e manutenção do sistema.",
+    "id": 4
+  },
+  {
+    "statement": "Os iteradores de coleção em Java obtidos a partir da interface Collection são implementados com a aplicação de qual padrão de projeto?",
+    "alternatives": [
+      "Abstract Factory",
+      "Factory Method",
+      "Singleton",
+      "Prototype",
+      "Builder"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "O padrão de projeto Factory Method é utilizado para criar objetos de uma classe sem expor sua implementação. O iterador de coleção em Java é implementado com a aplicação do padrão de projeto Factory Method, pois ele cria objetos de uma classe sem expor sua implementação.",
+    "id": 5
+  },
+  {
+    "statement": "Sobre o padrão Abstract Factory, assinale a alternativa correta:",
+    "alternatives": [
+      "Sua implementação requer a definição de uma operação chamada clone em cada fábrica concreta.",
+      "Sua implementação pode envolver a aplicação do padrão Factory Method.",
+      "Seu propósito é abstrair o processo de construção de um objeto complexo formado por vários passos.",
+      "Uma fábrica pode criar apenas um tipo de produto.",
+      "O construtor de cada fábrica deve ser definido como private."
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "O padrão Abstract Factory pode envolver a aplicação do padrão Factory Method, pois ambos os padrões são utilizados para criar objetos de forma abstrata.",
+    "id": 6
+  },
+  {
+    "statement": "Em um projeto de software para gestão de bibliotecas, o padrão Singleton é utilizado para garantir uma única instância do sistema de gerenciamento de usuários. Este padrão assegura que todas as operações de empréstimo e devolução de livros sejam gerenciadas de forma centralizada.\nQual é a principal característica do padrão Singleton utilizada neste contexto?",
+    "alternatives": [
+      "Permite a criação de múltiplas instâncias de uma classe.",
+      "Facilita a criação de objetos complexos em etapas.",
+      "Garante uma única instância de uma classe em toda a aplicação.",
+      "Fornece uma interface para criar famílias de objetos relacionados.",
+      "Permite clonar objetos mantendo o mesmo estado."
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "O padrão Singleton é essencial para cenários onde uma única instância de uma classe é necessária para coordenar ações em todo o sistema. No caso do sistema de gerenciamento de usuários de uma biblioteca, ele assegura que todas as operações relacionadas a empréstimos e devoluções sejam controladas de forma unificada, evitando inconsistências e duplicações.",
+    "id": 7
+  },
+  {
+    "statement": "Analise a estratégia de solução a seguir:\n\"Definir um construtor private e implementar uma operação estática que retorna uma instância criada em uma operação com escopo static e armazenada como um atributo static dentro da própria classe\".\nAssinale a alternativa com o nome do padrão que define essa estratégia:",
+    "alternatives": [
+      "Abstract Factory",
+      "Factory Method",
+      "Singleton",
+      "Prototype",
+      "Builder"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "O padrão Singleton define uma classe que tem apenas uma instância. O construtor da classe é privado, o que impede que outras classes criem novas instâncias. A classe fornece um método estático que retorna a única instância da classe.",
+    "id": 8
+  },
+  {
+    "statement": "Assinale o padrão que utiliza uma fábrica de objetos de modo a gerenciar a instanciação e o compartilhamento de objetos imutáveis utilizados em larga escala em um sistema:",
+    "alternatives": [
+      "Proxy",
+      "Flyweight",
+      "Facade",
+      "Composite",
+      "Adapter"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "O padrão Flyweight utiliza uma fábrica de objetos de modo a gerenciar a instanciação e o compartilhamento de objetos imutáveis utilizados em larga escala em um sistema.",
+    "id": 9
+  },
+  {
+    "statement": "Fornecer uma interface de alto nível para os módulos clientes acessarem um componente ou subsistema, desacoplando os módulos clientes da estrutura interna do subsistema e reduzindo o número de elementos com os quais os módulos clientes precisam interagir para realizar um serviço. Assinale a alternativa com o nome do padrão que possui esse propósito:",
+    "alternatives": [
+      "Facade",
+      "Composite",
+      "Proxy",
+      "Abstract Factory",
+      "Bridge"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "O padrão Facade fornece uma interface de alto nível para os módulos clientes acessarem um componente ou subsistema, desacoplando os módulos clientes da estrutura interna do subsistema e reduzindo o número de elementos com os quais os módulos clientes precisam interagir para realizar um serviço.",
+    "id": 10
+  },
+  {
+    "statement": "Sobre o padrão Facade, assinale a alternativa correta:",
+    "alternatives": [
+      "Com a aplicação do padrão Facade, os módulos clientes passam a depender apenas de uma interface de alto nível oferecida por um subsistema, não podendo utilizar diretamente elementos definidos dentro desse subsistema.",
+      "Com a aplicação do padrão Facade, os módulos clientes podem utilizar um componente ou subsistema por meio de uma interface de alto nível.",
+      "O padrão Facade visa fornecer aos módulos clientes uma interface de alto nível para a instanciação de objetos complexos.",
+      "O padrão Facade fornece uma interface de alto nível para a manipulação de uma hierarquia de objetos complexos.",
+      "O padrão Facade permite adicionar funcionalidades de alto nível de abstração a componentes já existentes."
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "O padrão Facade é um padrão de projeto de software que fornece uma interface de alto nível para um conjunto de interfaces de baixo nível. Isso permite que os módulos clientes utilizem um componente ou subsistema por meio de uma interface de alto nível, sem precisar conhecer os detalhes da implementação do componente ou subsistema.",
+    "id": 11
+  },
+  {
+    "statement": "Um colega seu de trabalho está implementando a interface com o usuário de um sistema que dispara a execução de uma lógica de negócio envolvendo vários objetos. Ele implementa uma primeira versão que faz diversas chamadas a objetos da lógica de negócio porque não existe uma interface de mais alto nível disponível que encapsule esta complexidade. Para piorar, ao implementar um segundo módulo de interface com o usuário, ele se depara com o mesmo problema, tendo que copiar e colar partes da lógica utilizadas no primeiro módulo de interface com o usuário. Ao revisar o código feito pelo seu colega, qual padrão você recomendaria que ele utilizasse para diminuir o acoplamento entre os módulos de interface com o usuário e módulos referentes à lógica de negócio?",
+    "alternatives": [
+      "Proxy",
+      "Composite",
+      "Flyweight",
+      "Adapter",
+      "Facade"
+    ],
+    "correctAnswerIndex": 4,
+    "explanation": "O padrão Facade é um padrão de projeto que provê uma interface simplificada para um conjunto de interfaces de um subsistema. Ele encapsula a complexidade do subsistema, permitindo que os clientes interajam com ele de forma mais simples. Neste caso, o padrão Facade poderia ser utilizado para diminuir o acoplamento entre os módulos de interface com o usuário e módulos referentes à lógica de negócio. O padrão Facade encapsularia a complexidade da lógica de negócio, permitindo que os módulos de interface com o usuário interajam com ela de forma mais simples.",
+    "id": 12
+  },
+  {
+    "statement": "Identifique no código a seguir o padrão que está sendo utilizado para ler o arquivo texto.\n\npublic class Exemplo {\n  public static void main(String[] args) {\n    try {\n      BufferedReader reader = new BufferedReader(new FileReader(\"exemplo.txt\"));\n      String line;\n      while ((line = reader.readLine()) != null)\n        System.out.println(line);\n    } catch (IOException e) {\n      System.err.format(\"IOException: %s%n\", e);\n    }\n  }\n}",
+    "alternatives": [
+      "Decorator",
+      "Proxy",
+      "Facade",
+      "Bridge",
+      "Flyweight"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "A resposta certa é: Decorator",
+    "id": 13
+  },
+  {
+    "statement": "Assinale a alternativa que expressa a intenção do padrão de projeto Template Method:",
+    "alternatives": [
+      "Encapsular uma família de algoritmos em objetos, permitindo que os módulos clientes possam utilizar esses algoritmos de forma intercambiável.",
+      "Definir uma relação de dependência entre objetos, de modo a garantir que modificações no estado do objeto detentor da informação sejam notificadas automaticamente para os objetos inscritos previamente como interessados em receber essas notificações.",
+      "Implementar a estrutura de um algoritmo genérico em uma superclasse, considerando que os passos comuns são implementados na própria superclasse, enquanto os passos específicos são implementados nas suas subclasses.",
+      "Permite capturar o estado interno de um objeto, permitindo que o seu estado seja restaurado posteriormente, sem quebrar o encapsulamento desse objeto.",
+      "Encapsular uma requisição em um objeto, permitindo o registro do histórico de requisições disparadas pelos módulos cliente e a criação de filas de requisições."
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "O padrão de projeto Template Method tem como objetivo principal definir a estrutura de um algoritmo genérico em uma superclasse. Nesse padrão, os passos comuns do algoritmo são implementados na própria superclasse, enquanto os passos específicos, que podem variar conforme a necessidade, são implementados nas subclasses. Dessa forma, o Template Method permite que as subclasses redefinam certas etapas de um algoritmo sem alterar a estrutura do algoritmo em si.",
+    "id": 14
+  },
+  {
+    "statement": "\"Seja um cenário em que existem vários objetos capazes de realizar o processamento associado a uma requisição. Esses objetos são organizados em uma lista encadeada de modo que a requisição vai sendo passada do primeiro objeto receptor da requisição para o próximo da lista, e assim sucessivamente, até que o resultado desejado seja atingido\".\nAssinale a alternativa com o nome do padrão com esse propósito:",
+    "alternatives": [
+      "Chain of Responsibility",
+      "Command",
+      "Strategy",
+      "Mediator",
+      "Iterator"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "O padrão de design descrito no enunciado é conhecido como \"Chain of Responsibility\". Este padrão permite que uma requisição seja passada ao longo de uma cadeia de objetos receptores até que um deles possa processá-la. Cada objeto na cadeia decide se pode processar a requisição ou se deve passá-la para o próximo objeto na cadeia. Portanto, a alternativa correta é a \"Chain of Responsibility\".",
+    "id": 15
+  },
+  {
+    "statement": "Esse padrão define uma estrutura similar à de um esquema Publisher-Subscriber, pois existe um Publisher detentor de um conjunto de informações e registra um conjunto de objetos interessados em receber notificações de modificação desse conjunto de informações, ou seja, do estado do Publisher. Ao ter o seu estado interno modificado, o Publisher notifica os Subscribers que, por sua vez, executam algum procedimento específico de tratamento dessa modificação. Assinale a opção com o padrão correspondente à descrição acima.",
+    "alternatives": [
+      "Observer",
+      "State",
+      "Template Method",
+      "Strategy",
+      "Visitor"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "O padrão descrito no enunciado é o Observer. Este é um padrão de projeto de software que define uma dependência um-para-muitos entre objetos, de maneira que quando um objeto muda de estado, todos os seus dependentes são notificados e atualizados automaticamente. Neste caso, o Publisher é o objeto que possui as informações e os Subscribers são os objetos que estão interessados em receber as notificações de modificação dessas informações.",
+    "id": 16
+  },
+  {
+    "statement": "Suponha que existam diferentes algoritmos para resolver um problema, sendo que cada algoritmo se aplica melhor a um contexto específico (ex: volume maior ou menor de dados, frequência de modificações e de consultas). Esse padrão sugere resolver o problema encapsulando cada algoritmo em uma classe distinta, que implementa uma interface padrão utilizada pelos módulos clientes desses algoritmos. Assinale a alternativa com o nome do padrão que possui o propósito descrito no enunciado:",
+    "alternatives": [
+      "Strategy",
+      "Command",
+      "Memento",
+      "Chain of Responsibility",
+      "Mediator"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "O padrão Strategy permite que um algoritmo seja selecionado e trocado em tempo de execução, sem alterar o código do cliente.",
+    "id": 17
+  },
+  {
+    "statement": "Na implementação desse padrão, cada objeto de uma estrutura hierárquica deve definir uma operação Accept, que recebe um objeto de uma classe X como parâmetro. A classe X, por sua vez, implementa uma interface genérica Z, definindo uma operação específica de tratamento para cada tipo de objeto que pertença à estrutura hierárquica. Assinale a opção com o nome do padrão cuja estrutura de solução foi descrita no enunciado.",
+    "alternatives": [
+      "Strategy",
+      "Template Method",
+      "Observer",
+      "State",
+      "Visitor"
+    ],
+    "correctAnswerIndex": 4,
+    "explanation": "O padrão Visitor é utilizado para percorrer uma estrutura hierárquica de objetos e aplicar uma operação a cada um deles. No enunciado, é descrito que cada objeto de uma estrutura hierárquica deve definir uma operação Accept, que recebe um objeto de uma classe X como parâmetro. A classe X, por sua vez, implementa uma interface genérica Z, definindo uma operação específica de tratamento para cada tipo de objeto que pertença à estrutura hierárquica. Isso é exatamente o que o padrão Visitor faz: ele define uma operação Accept para cada tipo de objeto na estrutura hierárquica, e cada objeto implementa essa operação de forma diferente. Assim, o padrão Visitor permite que uma operação seja aplicada a todos os objetos de uma estrutura hierárquica, independentemente de sua classe.",
+    "id": 18
+  },
+  {
+    "statement": "Você está desenvolvendo um sistema para acompanhar as cotações da bolsa de valores. As cotações podem ser acompanhadas na interface com usuário na forma textual (ticker da ação e o seu valor) e na forma de um gráfico de candlesticks, apresentando o histórico das cotações em um período do tempo. As duas formas de visualização devem estar em sincronia com as variações que ocorrem com o valor da cotação das ações. Assinale a alternativa com o nome do padrão que pode ser aplicado para resolver esse problema de sincronização de visualizações de um conjunto de informações com a sua fonte.",
+    "alternatives": [
+      "Strategy",
+      "State",
+      "Iterator",
+      "Observer",
+      "Mediator"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "O padrão de projeto Observer é a resposta correta. Este padrão é usado quando uma mudança em um objeto requer a mudança de outros, e você não sabe quantos objetos precisam ser alterados. No contexto da questão, o padrão Observer permite que as diferentes visualizações (texto e gráfico) sejam notificadas e atualizadas automaticamente quando há uma mudança no valor da cotação das ações, mantendo assim a sincronia entre as visualizações e a fonte de dados.",
+    "id": 19
+  },
+  {
+    "statement": "Sobre o padrão Mediator, assinale a alternativa correta:",
+    "alternatives": [
+      "Faz a mediação da execução de um conjunto de algoritmos paralelos, de forma que não haja problemas de sincronização.",
+      "Pode ser aplicado em conjunto com o padrão Observer.",
+      "Transforma uma interação entre objetos de uma estrutura 1-N para uma estrutura N-N.",
+      "Encapsula requisições em objetos, mediando o registro do histórico das requisições e o gerenciamento de uma fila de requisições.",
+      "Permite definir um conjunto de passos em uma superclasse, sendo os passos comuns implementados como métodos dessa superclasse, enquanto os passos específicos são implementados nas suas subclasses."
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "O padrão Mediator é um padrão de design de software que permite a redução do acoplamento entre classes, fazendo com que a comunicação entre elas seja feita indiretamente, através de um objeto mediador. Nesse sentido, o padrão Mediator pode, de fato, ser aplicado em conjunto com o padrão Observer, que define uma dependência um-para-muitos entre objetos, de modo que quando um objeto muda de estado, todos os seus dependentes são notificados e atualizados automaticamente.",
+    "id": 20
+  },
+  {
+    "statement": "Sobre o padrão Observer, assinale a alternativa correta:",
+    "alternatives": [
+      "É responsável por observar e promover as mudanças de estado de um objeto que possui um ciclo de vida complexo.",
+      "Define uma cadeia de objetos responsáveis pelo processamento de uma requisição, em que cada objeto da cadeia é responsável por observar eventos gerados por um elemento central, realizar algum processamento e notificar o próximo objeto da sequência para continuar o processamento.",
+      "É frequentemente utilizado na implementação de interfaces gráficas complexas, em que uma fonte de informação precisa estar sincronizada com diferentes visualizações apresentadas simultaneamente para o usuário.",
+      "O conceito de polimorfismo não está presente na solução proposta pelo padrão.",
+      "Permite o acesso sequencial a objetos organizados em uma coleção, sem expor a representação interna dessa coleção."
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "O padrão Observer é frequentemente utilizado na implementação de interfaces gráficas complexas, em que uma fonte de informação precisa estar sincronizada com diferentes visualizações apresentadas simultaneamente para o usuário. Isso ocorre porque o padrão Observer permite que um objeto (o observador) seja notificado quando outro objeto (o assunto) sofre uma mudança de estado. Dessa forma, o observador pode atualizar sua representação da informação de acordo com a mudança de estado do assunto.",
+    "id": 21
+  },
+  {
+    "statement": "Esse padrão encapsula uma requisição em um objeto, desacoplando o requisitante e o objeto executor. Esse encapsulamento permite registrar o histórico de requisições, reproduzir essas requisições em outro ambiente, bem como implementar operações de desfazer ou refazer o processamento associado à requisição. Assinale a alternativa com o nome do padrão que possui esse propósito.",
+    "alternatives": [
+      "Chain of Responsibility",
+      "Command",
+      "Mediator",
+      "Iterator",
+      "Template Method"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "O padrão de projeto descrito no enunciado é o 'Command'. Este padrão é caracterizado por encapsular uma solicitação como um objeto, permitindo assim que os usuários parametrizem clientes com filas, solicitações e operações. Além disso, permite que essas operações sejam desfeitas. O padrão Command é útil para implementar, por exemplo, operações de desfazer/refazer em um editor de texto ou para processar solicitações de diferentes tipos com diferentes operações.",
+    "id": 22
+  },
+  {
+    "statement": "Na implementação de um processo complexo, um módulo A chama operações de um módulo B e de um módulo C. B, por sua vez, chama operações de C e de D. O módulo C chama operações de A e de E. O módulo D chama operações dos módulos B e C. Esse cenário ilustra uma interação entre objetos no estilo muitos para muitos. Para simplificar esse processo, define-se um objeto que centraliza todas as interações entre esses objetos, de modo que eles passam a se comunicar apenas com esse elemento central. Dessa forma, o elemento central X passa a receber uma notificação de A, para então chamar operações de B e C. Da mesma maneira, a partir de uma notificação enviada por B, X chama operações de C e de D. Essa descrição corresponde à estrutura de solução de qual padrão?",
+    "alternatives": [
+      "Chain of Responsibility",
+      "Strategy",
+      "Visitor",
+      "Template Method",
+      "Mediator"
+    ],
+    "correctAnswerIndex": 4,
+    "explanation": "O padrão de projeto descrito no enunciado é o Mediator. Este padrão é utilizado quando existem muitos objetos que interagem entre si. O objeto central, chamado mediador, controla como e quando os objetos irão interagir, reduzindo o acoplamento entre eles e simplificando a comunicação. No cenário descrito, o elemento central X atua como mediador entre os módulos A, B, C, D e E.",
+    "id": 23
+  },
+  {
+    "statement": "Este padrão substitui soluções condicionais baseadas em switch-case ou if-then-else por uma chamada genérica de operação para um objeto que pode assumir diferentes formas em tempo de execução. Assinale a alternativa com o nome do padrão GRASP correspondente a esta descrição:",
+    "alternatives": [
+      "Acoplamento Baixo.",
+      "Polimorfismo.",
+      "Indireção.",
+      "Especialista na Informação.",
+      "Controlador."
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "O padrão GRASP denominado Polimorfismo é o que se encaixa na descrição dada no enunciado. O Polimorfismo permite que um objeto assuma diferentes formas em tempo de execução, substituindo soluções condicionais baseadas em switch-case ou if-then-else por uma chamada genérica de operação. Isso é feito através da criação de uma interface genérica, que pode ter diversas implementações específicas. Assim, a estrutura condicional é substituída por uma única chamada feita pela interface genérica, tornando o código mais limpo e eficiente.",
+    "id": 24
+  },
+  {
+    "statement": "Ao invés de colocarmos o cálculo do frete de um pedido na classe Pedido, optamos por criar uma hierarquia de classes para encapsular os diferentes algoritmos de cálculo de frete que temos no sistema. Assinale a alternativa com o nome do padrão GRASP que recomenda a criação de classes que não representam diretamente elementos concretos encontrados no domínio no negócio, segundo uma decomposição de responsabilidades por comportamento e não por representação, como descreve o cálculo do frete.",
+    "alternatives": [
+      "Invenção Pura.",
+      "Especialista na Informação.",
+      "Polimorfismo.",
+      "Acoplamento Baixo.",
+      "Indireção."
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "O padrão GRASP denominado Invenção Pura é utilizado quando se deseja criar classes que não representam diretamente elementos concretos encontrados no domínio do negócio. Este padrão é aplicável quando se busca uma decomposição de responsabilidades baseada no comportamento e não na representação. No exemplo dado, a criação de uma hierarquia de classes para encapsular os diferentes algoritmos de cálculo de frete é um exemplo de aplicação deste padrão. Essas classes não representam um conceito direto do domínio do problema, mas são criadas para melhor organizar e estruturar o sistema, permitindo uma maior flexibilidade e manutenibilidade.",
+    "id": 25
+  },
+  {
+    "statement": "Assinale a alternativa que apresenta os níveis de acoplamento entre módulos ordenados do mais baixo para o mais alto:",
+    "alternatives": [
+      "Dados - Estrutura - Externo - Controle - Conteúdo - Global",
+      "Dados - Controle - Estrutura - Externo - Conteúdo - Global",
+      "Estrutura - Dados - Controle - Conteúdo - Global - Externo",
+      "Dados - Estrutura - Controle - Externo - Global - Conteúdo",
+      "Estrutura - Dados - Controle - Global - Externo - Conteúdo"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "A resposta correta é: Dados - Estrutura - Controle - Externo - Global - Conteúdo. O acoplamento entre módulos é uma medida de quão fortemente um módulo está conectado, ou dependente, de outros módulos. A ordem correta, do nível mais baixo para o mais alto é a seguinte: 1. Acoplamento de dados: ocorre quando um módulo se comunica com outro passando apenas os dados necessários para que o módulo chamado cumpra sua responsabilidade. 2. Acoplamento de estrutura: ocorre quando um módulo passa a estrutura de dados para um módulo chamado, utilizando apenas um pequeno subconjunto de dados da estrutura. 3. Acoplamento de controle: acontece quando um módulo controla a lógica interna de outro módulo por meio da passagem de alguma informação de controle. 4. Acoplamento externo: ocorre quando módulos compartilham alguma parte do ambiente externo ao software. 5. Acoplamento global: ocorre quando há comunicação por meio de recursos como variáveis globais. 6. Acoplamento de conteúdo: ocorre quando um módulo utiliza aspectos de implementação de outro módulo.",
+    "id": 26
+  },
+  {
+    "statement": "Assinale a alternativa com uma afirmativa correta sobre o padrão GRASP Variações Protegidas.",
+    "alternatives": [
+      "O padrão Variações Protegidas sugere proteger o sistema de variações concentrando a lógica dessas variações em um módulo controlador.",
+      "O padrão Variações Protegidas sugere identificar pontos do sistema propensos a variações e isolá-los em um módulo com coesão lógica.",
+      "O padrão Variações Protegidas sugere proteger o sistema de variações por meio de parâmetros definidos em uma classe com acesso global.",
+      "O padrão Variações Protegidas sugere proteger as variações de algoritmos sensíveis por meio do uso de recursos de criptografia.",
+      "O padrão Variações Protegidas sugere identificar pontos do sistema propensos a variações e isolá-los com a criação de interfaces no seu entorno."
+    ],
+    "correctAnswerIndex": 4,
+    "explanation": "O padrão GRASP Variações Protegidas é uma técnica de design de software que visa identificar e proteger os pontos de variação de um software. Este padrão aplica conceitos fundamentalmente de orientação a objetos, como encapsulamento, interfaces e polimorfismo, para esses pontos de variação. A alternativa correta é a que sugere a identificação de pontos do sistema propensos a variações e o isolamento desses pontos por meio da criação de interfaces no redor deles. Isso permite que as variações sejam gerenciadas de forma eficaz, minimizando o impacto das mudanças no restante do sistema.",
+    "id": 27
+  },
+  {
+    "statement": "Uma classe X contém o seguinte conjunto de métodos:\n• Fechar arquivos\n• Fechar conexão com banco de dados\n• Finalizar tarefas em execução em segundo plano\n• Liberar buffers de armazenamento temporário\n• Finalizar operação, que é um método executado na finalização do sistema e que chama todos os métodos anteriores.\nAssinale a alternativa com o tipo de coesão da classe X.",
+    "alternatives": [
+      "Coesão Coincidente",
+      "Coesão Temporal",
+      "Coesão Lógica",
+      "Coesão Funcional",
+      "Coesão Sequencial"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Na coesão temporal seus elementos são agrupados por serem executados em um determinado instante do tempo, ou seja, quando todas as operações são executadas na inicialização do sistema. No caso da classe X, todos os métodos (fechar arquivos, fechar conexão com banco de dados, finalizar tarefas em execução, liberar buffers e finalizar operação) são executados no mesmo momento - na finalização do sistema. Portanto, a classe possui coesão temporal, pois os métodos estão agrupados porque executam suas ações simultaneamente em um ponto específico do ciclo de vida da aplicação.",
+    "id": 28
+  },
+  {
+    "statement": "Assinale a alternativa que contém tipos de coesão de um módulo em ordem do tipo de coesão mais baixa para a mais alta:",
+    "alternatives": [
+      "Temporal - Lógica - Procedural",
+      "Lógica - Coincidente - Sequencial",
+      "Procedural - Sequencial - Comunicação",
+      "Coincidente - Temporal - Sequencial",
+      "Procedural - Lógica - Funcional"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "A resposta correta é: Coincidente - Temporal - Sequencial. A coesão de um módulo é determinada pela maneira como os elementos que o compõem são agrupados. A ordem de coesão, do nível mais baixo para o mais alto, é a seguinte: Coincidente, Temporal e Sequencial. A coesão Coincidente é quando os elementos são agrupados de forma arbitrária em um módulo. A coesão Temporal ocorre quando todas as operações são executadas durante a inicialização do sistema. Por fim, a coesão Sequencial ocorre quando os resultados de uma etapa são usados como entrada para a próxima etapa.",
+    "id": 29
+  },
+  {
+    "statement": "O padrão GoF Mediator reduz uma rede de dependências entre objetos de uma topologia N x N para uma topologia 1 x N, introduzindo um objeto central que recebe as notificações enviadas pelos objetos mediados e encaminha o processamento para os objetos responsáveis. Qual padrão GRASP está diretamente relacionado à estratégia de introduzir um objeto para intermediar a interação entre outros objetos?",
+    "alternatives": [
+      "Indireção",
+      "Polimorfismo",
+      "Especialista na Informação",
+      "Criador",
+      "Coesão Alta"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Sendo uma técnica simples e utilizada em projetos de software, a Indireção pode ser utilizada em diversas situações. Dentro delas, a comunicação entre objetos remotos bem como introduzir uma camada entre o cliente e o fornecedor. O padrão GRASP Indireção está diretamente relacionado à estratégia de introduzir um objeto para intermediar a interação entre outros objetos, reduzindo assim as dependências diretas entre eles. Isso é exatamente o que o padrão GoF Mediator faz, ao introduzir um objeto central (mediador) que gerencia a comunicação entre os outros objetos.",
+    "id": 30
+  },
+  {
+    "statement": "Veja o código a seguir e assinale a alternativa com o tipo de acoplamento existente entre a classe Exemplo e a classe Lampada:\n\npublic class Lampada {\n  public static final int LIGAR = 1;\n  public static final int DESLIGAR = 0;\n  \n  public metodoOperacaoCodigo() {\n    switch(codigo) {\n      case LIGAR:\n        // executa procedimento para ligar a lampada\n        break;\n      case DESLIGAR:\n        // executa procedimento para ligar a lampada\n        break;\n    }\n  }\n}\n\npublic class Exemplo {\n  public static void main(String [] args) {\n    Lampada lampada = new Lampada();\n    lampada.realizarOperacao(Lampada.LIGAR);\n  }\n}",
+    "alternatives": [
+      "Acoplamento Global.",
+      "Acoplamento de Estrutura.",
+      "Acoplamento Funcional.",
+      "Acoplamento Externo.",
+      "Acoplamento de Controle."
+    ],
+    "correctAnswerIndex": 4,
+    "explanation": "Em função de própria especificação, o acoplamento de controle ocorre quando um módulo controla a lógica interna de outro módulo por meio de passagens de alguma informação de controle. No código apresentado, a classe Exemplo passa um parâmetro de controle (Lampada.LIGAR ou Lampada.DESLIGAR) para a classe Lampada, que usa este parâmetro para controlar qual procedimento será executado internamente. Dessa forma, a classe Exemplo está controlando o comportamento interno da classe Lampada através da passagem de valores de controle, caracterizando assim um acoplamento de controle entre as duas classes.",
+    "id": 31
+  },
+  {
+    "statement": "Assinale a alternativa que descreve uma situação em que a utilização do padrão Especialista de Informação pode comprometer a coesão de um módulo.",
+    "alternatives": [
+      "Quando definimos uma classe que forneça uma interface de alto nível para módulos clientes utilizarem para disparar operações do negócio.",
+      "Quando colocamos em uma mesma classe operações de naturezas diferentes como lógica do negócio e acesso a banco de dados, uma vez que eles utilizam as mesmas informações da classe.",
+      "Quando definimos um objeto intermediário para mediar a comunicação entre objetos remotos.",
+      "Quando introduzimos uma interface abstrata em substituição a um código centralizado em um módulo com estruturas condicionais do tipo switch-case ou if-then-else.",
+      "Quando definimos a responsabilidade por criar um objeto para a classe que contém todas as informações necessárias para realizar essa criação."
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "O padrão Especialista de Informação atribui responsabilidades à classe que possui o conhecimento necessário para realizá-las. No entanto, quando colocamos em uma mesma classe operações de naturezas diferentes, como lógica do negócio e acesso a banco de dados, a coesão do módulo pode ser comprometida. Isso ocorre porque haverá uma dualidade de responsabilidades na classe, o que fere o princípio fundamental da coesão, que preconiza que uma classe ou módulo deve ter uma única responsabilidade bem definida. Dessa forma, embora a classe possua as informações necessárias para realizar essas operações, sua utilização para colocar operações de diferentes naturezas na mesma classe compromete a coesão.",
+    "id": 32
+  },
+  {
+    "statement": "Um amigo seu está desenvolvendo um sistema com dezenas de casos de uso. Esse sistema pode ser usado em uma interface web e em um aplicativo móvel. Você o aconselha a criar uma classe para cada caso de uso que façam por receber os eventos lógicos recebidos dessas interfaces e coordenar a produção das respostas que o sistema deve produzir para esses eventos. Assinale a alternativa com o nome do padrão GRASP descrito na recomendação descrita:",
+    "alternatives": [
+      "Indireção.",
+      "Criador.",
+      "Mediador.",
+      "Controlador.",
+      "Polimorfismo."
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "O controlador é um elemento de lógica de negócio responsável por coordenar a produção da resposta aos eventos lógicos gerados por componentes de interface do sistema com elementos externos. O padrão GRASP Controlador é utilizado para criar uma classe que atua como intermediária entre a interface (web ou móvel) e a lógica de negócio, recebendo os eventos gerados pelos usuários e coordenando a execução das operações necessárias para produzir as respostas apropriadas. Ao criar uma classe controladora para cada caso de uso, você garante uma boa separação entre a camada de apresentação e a camada de lógica de negócio, facilitando a manutenção e reutilização do código em diferentes interfaces.",
+    "id": 33
+  },
+  {
+    "statement": "Uma mudança essencial no modelo de programação Java, com a evolução do JEE, foi o uso de anotações nas diversas tarefas de configuração dos EJBs do aplicativo. Para que serve a anotação Local no ambiente de criação de EJBs?",
+    "alternatives": [
+      "Definir um Stateless Session Bean.",
+      "Definir um contexto de persistência local para o Session Bean.",
+      "Definir a interface de acesso às entidades do JPA.",
+      "Definir um Stateful Session Bean.",
+      "Definir a interface de acesso local ao pool de EJBs."
+    ],
+    "correctAnswerIndex": 4,
+    "explanation": "A anotação Local é utilizada no ambiente de criação de EJBs para definir a interface de acesso local ao pool de EJBs. Isso significa que ela é usada para especificar que a interface de um bean é visível apenas para outros beans no mesmo aplicativo. Portanto, a alternativa correta é: Definir a interface de acesso local ao pool de EJBs. A anotação Local permite que apenas clientes locais (no mesmo JVM) acessem o bean, diferenciando-se da anotação Remote que permite acesso remoto.",
+    "id": 34
+  },
+  {
+    "statement": "Em uma aplicação corporativa Java EE seguindo a arquitetura MVC, as camadas são implementadas com tecnologias específicas:\n\n• A camada Controller recebe requisições HTTP do usuário, coordena chamadas à camada de negócio e seleciona a View a ser exibida.\n\n• A camada Model encapsula a lógica de negócio e pode interagir com a persistência de dados.\n\nNo NetBeans, ao criar um projeto corporativo (Enterprise Application), qual combinação de tecnologias seria mais adequada para implementar [Model, Controller] nesta aplicação?",
+    "alternatives": [
+      "JPA e JSP",
+      "EJB e Servlet",
+      "Servlet e EJB",
+      "JSP e EJB",
+      "EJB e JPA"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "A combinação mais adequada é EJB e Servlet. Na camada Model (Modelo / Lógica de Negócio), o EJB (Enterprise JavaBeans) é utilizado para encapsular a lógica de negócio da aplicação. O EJB pode acessar a camada de persistência de dados usando JPA (Java Persistence API) e garante transações, segurança e escalabilidade no lado servidor. Importante: O JPA é usado dentro do EJB, portanto o EJB representa o Model completo, enquanto JPA trata apenas da persistência. Na camada Controller (Controlador / Coordenação), o Servlet é utilizado para receber requisições HTTP do usuário, interagir com o Model (EJB) para processar a ação, e selecionar a View a ser exibida (JSP ou JSF). O Controller é responsável por mediar entre a View e o Model, mas não deve conter lógica de negócio.",
+    "id": 35
+  },
+  {
+    "statement": "A arquitetura MVC (Model, View e Controller) é utilizada de forma ampla na criação de sistemas cadastrais e caracteriza-se pela divisão do sistema em três camadas, com objetivos específicos. Considerando a divisão utilizada pelo MVC, a interface de usuário é o componente DAO estariam, respectivamente, nas camadas:",
+    "alternatives": [
+      "View e Model.",
+      "Controller e Model.",
+      "View e Controller.",
+      "Model e View.",
+      "Model e Controller."
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Na arquitetura MVC, a interface de usuário é representada pela camada View, que é responsável pela apresentação dos dados ao usuário. Já o componente DAO (Data Access Object), que é responsável pela comunicação com o banco de dados, está na camada Model. Portanto, a alternativa correta é a \"View e Model\". A View cuida da apresentação visual dos dados, enquanto o Model encapsula a lógica de negócio e o acesso aos dados através do DAO. O Controller atua como intermediário, recebendo as requisições do usuário e coordenando as operações entre a View e o Model.",
+    "id": 36
+  }
+]
