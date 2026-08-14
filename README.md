@@ -1,21 +1,29 @@
 # 📝 Simulado Interativo
 
 Uma aplicação web moderna para geração, execução e cadastro de simulados a partir de bancos de questões em formato **JSON**.
+<img width="924" height="698" alt="image" src="https://github.com/user-attachments/assets/6fbabe83-8e62-435b-982a-7285f625a4f1" />
+
 
 ---
 
 ## 🚀 Funcionalidades Principais
+
+<img width="618" height="453" alt="image" src="https://github.com/user-attachments/assets/607b0857-7756-4e40-b896-a64b0fcbed7e" />
 
 ### 1. 📂 Conexão e Troca de Arquivos JSON
 - **Conectar Arquivo Local**: Permite abrir qualquer arquivo `.json` do seu computador.
 - **Compatibilidade Universal**: Funciona em todos os navegadores (Chrome, Edge, Firefox, Safari, Opera e mobile), com suporte à escrita direta em disco (*File System Access API*) e fallback automático via seletor de arquivos.
 - **Carregar Banco Padrão**: Carrega rapidamente o arquivo de exemplo do projeto com 1 clique (útil quando executado via Live Server ou servidor web).
 
+<img width="1062" height="718" alt="image" src="https://github.com/user-attachments/assets/30a7851e-f95a-46e9-96b7-ff83f3999a5d" />
+
 ### 2. 🎯 Simulado Inteligente (10 Questões)
 - **Sorteio Aleatório**: Seleciona aleatoriamente 10 questões entre as disponíveis no banco.
 - **Controle de Repetições (Máx. 3 Usos)**: Cada questão só é sorteada no máximo 3 vezes para incentivar o estudo de todo o conteúdo.
 - **Feedback Imediato**: Ao selecionar uma opção, o sistema indica instantaneamente se está correta ou incorreta e exibe a explicação da resposta.
 - **Barra de Progresso**: Acompanhamento visual do progresso do simulado em tempo real.
+
+<img width="678" height="638" alt="image" src="https://github.com/user-attachments/assets/bc71e016-a278-4903-934d-3608e19fd5db" />
 
 ### 3. 📊 Relatório de Resultados e Gabarito
 - **Gráfico de Desempenho**: Gráfico circular estilizado com a porcentagem e pontuação final.
