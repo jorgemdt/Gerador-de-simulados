@@ -13,7 +13,7 @@ Uma aplicação web moderna para geração, execução e cadastro de simulados a
 ### 1. 📂 Conexão e Troca de Arquivos JSON
 - **Conectar Arquivo Local**: Permite abrir qualquer arquivo `.json` do seu computador.
 - **Compatibilidade Universal**: Funciona em todos os navegadores (Chrome, Edge, Firefox, Safari, Opera e mobile), com suporte à escrita direta em disco (*File System Access API*) e fallback automático via seletor de arquivos.
-- **Carregar Banco Padrão**: Carrega rapidamente o arquivo de exemplo do projeto com 1 clique (útil quando executado via Live Server ou servidor web).
+- **Carregar Banco Padrão**: Carrega rapidamente o arquivo de exemplo do projeto com 1 clique.
 
 <img width="1062" height="718" alt="image" src="https://github.com/user-attachments/assets/30a7851e-f95a-46e9-96b7-ff83f3999a5d" />
 
@@ -35,11 +35,13 @@ Uma aplicação web moderna para geração, execução e cadastro de simulados a
 ## 🛠️ Como Executar o Projeto
 
 1. Clone ou baixe este repositório no seu computador.
-2. Abra a pasta do projeto no **VS Code** (ou editor de sua preferência).
-3. Execute através da extensão **Live Server** no VS Code (clique em *Go Live* ou acesse `http://127.0.0.1:5500`).
-4. Na tela inicial:
-   - Clique em **"Carregar Banco Padrão"** ou **"Conectar Arquivo Local (.json)"** para selecionar suas questões.
+2. Navegue até a pasta do projeto e abra o arquivo **`index.html`** diretamente no seu navegador de preferência (dando um duplo clique nele ou arrastando-o para uma janela aberta do navegador).
+3. Na tela inicial:
+   - Clique em **"Conectar Arquivo Local (.json)"** (ou **"Carregar Banco Padrão"**) para selecionar suas questões.
    - Clique em **"Iniciar Simulado"** e bons estudos!
+
+### 🔒 Pasta `private/` (Arquivos Pessoais)
+O projeto conta com a pasta **`private/`** configurada no `.gitignore`. Você pode criar essa pasta na raiz do projeto e salvar seus próprios bancos de questões (`.json`) dentro dela sem que esses arquivos sejam enviados ao GitHub/repositório Git.
 
 ---
 
